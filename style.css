@@ -1,0 +1,124 @@
+@font-face {
+    font-family: 'youngSerif';
+    src: url(assets/fonts/young-serif/YoungSerif-Regular.ttf);
+}
+@font-face {
+    font-family: 'outFit';
+    src: url(assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'outFit'
+}
+.title{font-family: 'youngSerif';}
+body{
+    padding: 15vh 0 15vh 0;
+    display: flex;
+    max-width: 100vw;
+    justify-content: center;
+    background-color: rgb(243, 229, 216);
+}
+p, span{color: hsl(30, 10%, 34%);}
+ul li::marker, ol li::marker {
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+.prep ul li::marker {color: initial;}
+ul li,ol li{padding-left: 24px;}
+b{color: hsl(332, 51%, 32%);}
+.Main-body{ 
+    display: flex;
+    flex-direction: column;
+    max-width: 50vw;
+    padding: 48px;
+    background-color: white;
+    border-radius: 30px;
+    gap: 20px;
+}
+.Main-body img{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+.Main-body .intro h1{
+    font-family: 'youngSerif';
+    color: hsl(24, 5%, 18%);
+}
+.prep{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 15px 30px 15px 30px;
+    background-color: rgb(255, 247, 252);
+    border-radius: 20px;
+}
+.brown{color: hsl(14, 45%, 36%);}
+.subTitle{font-size: 32px;}
+strong{color:hsl(24, 5%, 18%);}
+.prep ul{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+.ingredients{
+    padding: 24px 0 24px 0;
+    border-bottom: 2px rgb(214, 214, 214) solid;
+}
+.ingredients ul{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.instruction{
+    padding: 24px 0 24px 0;
+    border-bottom: 2px rgb(214, 214, 214) solid;
+}
+.instruction ol{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.nutrition{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.nutrition .table{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 16px;
+    list-style-type: none;
+}
+.nutrition .table > *{
+    padding-bottom: 16px;
+    display: flex;
+    align-items: center;
+}
+.nutrition .table >*:not(:last-child){border-bottom: 1px solid rgb(160, 160, 160);}
+.nutrition .table .rows >*{flex: 1;}
+/*  ====================================
+    TABLET SIZE
+    ==================================== */
+@media (max-width: 769px) {
+    body{padding: 10vh 0;}
+    .Main-body{max-width: 80vw;}
+}
+/*  ====================================
+    MOBILE SIZE
+    ==================================== */
+@media (max-width: 426px) {
+    body{padding: 0px;}
+    .Main-body{
+        max-width: 100vw;
+        border-radius: 0px;
+    }
+    .intro img{
+        display: block;
+        width: 100vw;
+        height: auto;
+        margin:-48px -5vh 8px -5vh;
+        border-radius: 0px  
+    }
+}
